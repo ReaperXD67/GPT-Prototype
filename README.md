@@ -5,7 +5,7 @@
 </div>
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-transformer-ee4c2c?logo=pytorch&logoColor=white)](./model.py)
-[![Parameters](https://img.shields.io/badge/scale-≈125M-4d8dff)](./model.py)
+[![Parameters](https://img.shields.io/badge/scale-≈120M-4d8dff)](./model.py)
 [![Context](https://img.shields.io/badge/context-1024_tokens-16a085)](./model.py)
 [![Optimizer](https://img.shields.io/badge/optimizer-Muon_%2B_AdamW-b689ff)](./train.py)
 
@@ -34,7 +34,7 @@ The repository contains the transformer, tokenizer/data preparation, memory-mapp
 flowchart LR
   MIX["FineWeb-Edu + Python code + math"] --> TOK["BPE tokenizer"]
   TOK --> BIN["memory-mapped train.bin"]
-  BIN --> GPT["125M GPT"]
+  BIN --> GPT["120M GPT"]
   GPT --> MUON["Muon matrix updates"]
   GPT --> ADAM["AdamW remaining params"]
   MUON --> CKPT["checkpoint + history"]
